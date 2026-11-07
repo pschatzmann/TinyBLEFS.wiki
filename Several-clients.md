@@ -1,4 +1,3 @@
-# Several clients
 
 [`FileServer`](https://pschatzmann.github.io/TinyBLEFS/classtinyblefs_1_1FileServer.html) serves as many clients at the same time as its `maxSessions` argument allows (default 1):
 

@@ -1,4 +1,3 @@
-# Protocol
 
 Definitions are in `src/TinyBLEFS/Protocol.h` and `Session.h`. Version 1.
 

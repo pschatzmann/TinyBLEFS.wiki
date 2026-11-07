@@ -1,4 +1,3 @@
-# Server API
 
 ```cpp
 FileServer server(backend, transport, "sensor1", "/", 1, 4);

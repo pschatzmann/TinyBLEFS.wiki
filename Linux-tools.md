@@ -1,4 +1,3 @@
-# Linux tools
 
 Three programs in `tools/tinyblefs-cli/`, all requiring BlueZ (`bluetoothd`) and [SimpleBLE](https://github.com/OpenBluetoothToolbox/SimpleBLE):
 

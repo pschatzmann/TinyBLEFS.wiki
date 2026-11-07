@@ -1,4 +1,3 @@
-# TinyBLEFS
 
 Remote file access over BLE for Arduino and Linux. Source, installation and quick start: [GitHub repository](https://github.com/pschatzmann/TinyBLEFS).
 

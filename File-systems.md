@@ -1,4 +1,3 @@
-# File systems and platforms
 
 A server shares **one file system**, chosen by the backend you give to its constructor:
 

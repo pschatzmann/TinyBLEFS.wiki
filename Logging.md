@@ -1,4 +1,3 @@
-# Logging
 
 The global object `TinyBLEFSLogger` (class `tinyblefs::LoggerClass`, `Logger.h`) logs all errors and warnings of the library, with levels and a configurable output.
 

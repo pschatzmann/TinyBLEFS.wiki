@@ -1,4 +1,3 @@
-# Test results
 
 Status of version 0.1 (proof of concept), tested on 2026-11-06. Three levels of testing exist:
 

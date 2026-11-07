@@ -1,4 +1,3 @@
-# Transports
 
 A transport carries packets between one client and one server. The library never uses a BLE library directly; only the adapters do.
 
